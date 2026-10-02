@@ -5,7 +5,9 @@ For organizations whose employees contribute to OAI, a Corporate Contributor Lic
 The applicable agreements for the OpenAirInterface cn5g repositories are provided below.
 
 * [ICLA](https://github.com/user-attachments/files/31473202/ICLA-for-5GCN-SPGW-C-U.pdf)
-* [CCLA](https://github.com/user-attachments/files/31473204/CCLA-for-5GCN-SPGW-C-U.pdf)
+* [CCLA](https://github.com/user-attachments/files/32950368/CCLA-for-5GCN-SPGW-C_U.1.pdf)
+
+Please send the signed copy of the CLA to [oaicicdteam@openairinterface.org](mailto:oaicicdteam@openairinterface.org).
 
 > [!NOTE]
   You only need to sign the applicable CLA if you intend to contribute to the OAI codebase.
